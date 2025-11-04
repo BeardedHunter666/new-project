@@ -11,3 +11,21 @@ git add README.md
 git commit -m "init"
 git checkout -b development
 
+input instruction manual
+
+git add README.md
+git commit -m "Added instructions to README.md"
+
+git branch 
+
+git checkout master
+git merge development
+git status
+
+having msg - 
+"On branch master
+nothing to commit, working tree clean" 
+
+
+
+
