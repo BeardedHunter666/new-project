@@ -26,6 +26,9 @@ having msg -
 "On branch master
 nothing to commit, working tree clean" 
 
+create new repositories in github.com 
+git push -u origin master
+git push origin development
 
 
 
